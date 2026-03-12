@@ -1,6 +1,5 @@
 package com.example.csc325_firebase_webview_auth.view;
 
-
 import com.example.csc325_firebase_webview_auth.model.FirestoreContext;
 import com.google.cloud.firestore.Firestore;
 import com.google.firebase.auth.FirebaseAuth;
@@ -25,7 +24,10 @@ public class App extends Application {
     public void start(Stage primaryStage) throws Exception {
         fstore = contxtFirebase.firebase();
         fauth = FirebaseAuth.getInstance();
-        scene = new Scene(loadFXML("/files/AccessFBView.fxml"));
+
+        // CHANGED: Start at SplashScreen (was AccessFBView.fxml)
+        scene = new Scene(loadFXML("/files/SplashScreen.fxml"));
+        primaryStage.setTitle("Student Firebase Application");
         primaryStage.setScene(scene);
         primaryStage.show();
     }
@@ -35,12 +37,11 @@ public class App extends Application {
     }
 
     private static Parent loadFXML(String fxml) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource(fxml ));
+        FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource(fxml));
         return fxmlLoader.load();
     }
 
     public static void main(String[] args) {
         launch(args);
     }
-
 }

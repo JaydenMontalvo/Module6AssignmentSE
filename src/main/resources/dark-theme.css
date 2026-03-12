@@ -1,0 +1,252 @@
+/* ===== DARK THEME - Student Firebase Application ===== */
+
+/* Base colors */
+.root {
+    -fx-base: #1e1e2e;
+    -fx-background: #1e1e2e;
+    -fx-control-inner-background: #2a2a3e;
+    -fx-text-fill: #cdd6f4;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---- Roots ---- */
+.splash-root, .auth-root, .main-root {
+    -fx-background-color: #1e1e2e;
+}
+
+/* ---- Splash ---- */
+.splash-title {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #89b4fa;
+}
+
+.splash-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #a6adc8;
+}
+
+.splash-status {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6c7086;
+}
+
+.splash-progress {
+    -fx-accent: #89b4fa;
+}
+
+.splash-progress .track {
+    -fx-background-color: #313244;
+    -fx-background-radius: 4px;
+}
+
+/* ---- Auth card ---- */
+.card {
+    -fx-background-color: #2a2a3e;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 16, 0, 0, 4);
+}
+
+.section-header {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #cdd6f4;
+}
+
+.field-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #a6adc8;
+    -fx-font-weight: bold;
+}
+
+/* ---- Text fields ---- */
+.text-field-dark, .text-field-dark:focused {
+    -fx-background-color: #313244;
+    -fx-text-fill: #cdd6f4;
+    -fx-prompt-text-fill: #6c7086;
+    -fx-border-color: #45475a;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 13px;
+}
+
+.text-field-dark:focused {
+    -fx-border-color: #89b4fa;
+}
+
+/* ---- Password field inherits text-field-dark ---- */
+.password-field.text-field-dark {
+    -fx-background-color: #313244;
+    -fx-text-fill: #cdd6f4;
+    -fx-border-color: #45475a;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8 12 8 12;
+}
+
+/* ---- Buttons ---- */
+.btn-primary {
+    -fx-background-color: #89b4fa;
+    -fx-text-fill: #1e1e2e;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10 18 10 18;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #b4d0fe;
+}
+
+.btn-primary:disabled {
+    -fx-background-color: #45475a;
+    -fx-text-fill: #6c7086;
+}
+
+.btn-secondary {
+    -fx-background-color: #313244;
+    -fx-text-fill: #cdd6f4;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #45475a;
+    -fx-border-radius: 8px;
+    -fx-padding: 10 18 10 18;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #45475a;
+}
+
+.btn-link {
+    -fx-background-color: transparent;
+    -fx-text-fill: #89b4fa;
+    -fx-font-size: 12px;
+    -fx-padding: 4 0 4 0;
+    -fx-cursor: hand;
+    -fx-underline: true;
+}
+
+.btn-link:hover {
+    -fx-text-fill: #b4d0fe;
+}
+
+/* ---- Error label ---- */
+.error-label {
+    -fx-text-fill: #f38ba8;
+    -fx-font-size: 12px;
+    -fx-min-height: 16px;
+}
+
+/* ---- Main app top bar ---- */
+.top-bar {
+    -fx-background-color: #181825;
+    -fx-border-color: transparent transparent #313244 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.app-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #89b4fa;
+}
+
+.profile-label {
+    -fx-text-fill: #a6e3a1;
+    -fx-font-size: 12px;
+}
+
+/* ---- Menu bar ---- */
+.menu-bar-dark {
+    -fx-background-color: #11111b;
+    -fx-border-color: transparent transparent #313244 transparent;
+}
+
+.menu-bar-dark .menu {
+    -fx-text-fill: #cdd6f4;
+}
+
+.menu-bar-dark .menu:hover, .menu-bar-dark .menu:showing {
+    -fx-background-color: #313244;
+}
+
+.menu-bar-dark .menu-item {
+    -fx-background-color: #1e1e2e;
+}
+
+.menu-bar-dark .menu-item .label {
+    -fx-text-fill: #cdd6f4;
+}
+
+.menu-bar-dark .menu-item:focused {
+    -fx-background-color: #89b4fa;
+}
+
+.menu-bar-dark .menu-item:focused .label {
+    -fx-text-fill: #1e1e2e;
+}
+
+/* ---- Form area ---- */
+.form-area {
+    -fx-background-color: #181825;
+    -fx-border-color: transparent transparent #313244 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* ---- TableView ---- */
+.table-dark {
+    -fx-background-color: #1e1e2e;
+    -fx-border-color: #313244;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-table-cell-border-color: #313244;
+}
+
+.table-dark .column-header-background {
+    -fx-background-color: #181825;
+}
+
+.table-dark .column-header .label {
+    -fx-text-fill: #89b4fa;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.table-dark .table-row-cell {
+    -fx-background-color: #1e1e2e;
+    -fx-text-fill: #cdd6f4;
+    -fx-border-color: transparent transparent #2a2a3e transparent;
+}
+
+.table-dark .table-row-cell:odd {
+    -fx-background-color: #24243a;
+}
+
+.table-dark .table-row-cell:selected {
+    -fx-background-color: #45475a;
+}
+
+.table-dark .table-cell {
+    -fx-text-fill: #cdd6f4;
+    -fx-font-size: 13px;
+    -fx-padding: 8 12 8 12;
+}
+
+.placeholder-label {
+    -fx-text-fill: #6c7086;
+    -fx-font-size: 13px;
+}
+
+/* ---- Status bar ---- */
+.status-bar {
+    -fx-background-color: #11111b;
+    -fx-border-color: #313244 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+.status-text {
+    -fx-text-fill: #6c7086;
+    -fx-font-size: 11px;
+}

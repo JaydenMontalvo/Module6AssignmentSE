@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.csc325_firebase_webview_auth.view.LoginController"
+      styleClass="auth-root"
+      stylesheets="@/dark-theme.css"
+      alignment="CENTER"
+      spacing="16"
+      prefWidth="420" prefHeight="480">
+
+    <Label text="Student Firebase Application" styleClass="splash-title"/>
+    <Label text="Sign In" styleClass="section-header"/>
+
+    <VBox styleClass="card" spacing="14" maxWidth="340">
+        <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+        <Label text="Email" styleClass="field-label"/>
+        <TextField fx:id="emailField" promptText="you@example.com" styleClass="text-field-dark"/>
+
+        <Label text="Password" styleClass="field-label"/>
+        <PasswordField fx:id="passwordField" promptText="Password" styleClass="text-field-dark"/>
+
+        <Label fx:id="errorLabel" styleClass="error-label" wrapText="true"/>
+
+        <Button text="Sign In" onAction="#handleLogin" styleClass="btn-primary" maxWidth="Infinity"/>
+        <Button text="Don't have an account? Register" onAction="#goToRegister" styleClass="btn-link" maxWidth="Infinity"/>
+    </VBox>
+
+</VBox>

@@ -10,6 +10,9 @@ import java.io.IOException;
 /**
  *
  * @author MoaathAlrajab
+ * Modified By: Jay
+ * Modifications:
+ *   - Added setStorageBucket() to enable Firebase Storage (Requirement 6)
  */
 public class FirestoreContext {
 
@@ -17,6 +20,7 @@ public class FirestoreContext {
         try {
             FirebaseOptions options = new FirebaseOptions.Builder()
                     .setCredentials(GoogleCredentials.fromStream(getClass().getResourceAsStream("/files/key.json")))
+                    .setStorageBucket("module6assign.firebasestorage.app") // ADDED: enables Firebase Storage
                     .build();
             FirebaseApp.initializeApp(options);
             System.out.println("Firebase is initialized");
@@ -25,6 +29,5 @@ public class FirestoreContext {
         }
         return FirestoreClient.getFirestore();
     }
-
 
 }

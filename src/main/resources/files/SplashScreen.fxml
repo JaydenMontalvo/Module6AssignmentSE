@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.csc325_firebase_webview_auth.view.SplashController"
+      styleClass="splash-root"
+      stylesheets="@/dark-theme.css"
+      alignment="CENTER"
+      spacing="20"
+      prefWidth="500" prefHeight="350">
+
+    <Label text="Student Firebase Application" styleClass="splash-title"/>
+    <Label text="Firebase Student Management" styleClass="splash-subtitle"/>
+    <ProgressBar fx:id="progressBar" prefWidth="300" styleClass="splash-progress"/>
+    <Label fx:id="statusLabel" text="Initializing..." styleClass="splash-status"/>
+
+</VBox>
