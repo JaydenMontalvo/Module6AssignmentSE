@@ -28,7 +28,7 @@ import javafx.scene.control.TextField;
 public class AccessFBView {
 
 
-     @FXML
+    @FXML
     private TextField nameField;
     @FXML
     private TextField majorField;
